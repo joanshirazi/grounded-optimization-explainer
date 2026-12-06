@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "model_sha256": "c86f901c7ab24b08c4d84562cc7323946a79486d8a3b15aff571e4f2040a86e9",
+  "solver": {
+    "name": "illustrative-external-solver",
+    "version": "recorded-example-1"
+  },
+  "termination": "optimal",
+  "objective_value": 10.0,
+  "variables": {
+    "production_a": 2.0,
+    "production_b": 2.0
+  }
+}

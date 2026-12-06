@@ -1,0 +1,14 @@
+schema_version: 2
+questions:
+  - id: overview
+    type: model_overview
+    text: What kind of model is this?
+  - id: why_x
+    type: why_value
+    entity: x
+    text: Why is x set to its reported value?
+  - id: why_not_x_one
+    type: why_not_value
+    entity: x
+    target_value: 1
+    text: Why not set x to 1?

@@ -1,0 +1,21 @@
+schema_version: 1
+model:
+  title: Small integer production model
+  description: Selects whole production batches and an optional activation decision.
+  objective_unit: EUR/week
+  assumptions:
+    - The coefficients are fixed for this recorded run.
+variables:
+  x:
+    label: Production batches
+    description: Whole production batches selected.
+    unit: batches/week
+  y:
+    label: Activation decision
+    description: One when the optional production mode is active.
+    unit: binary decision
+constraints:
+  capacity:
+    label: Capacity
+    description: Limits combined use of capacity.
+    activity_unit: capacity units/week

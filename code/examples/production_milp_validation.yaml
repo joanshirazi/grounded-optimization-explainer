@@ -1,0 +1,22 @@
+schema_version: 1
+assertions:
+  - id: class_is_milp
+    type: expected_model_class
+    description: The benchmark is intended to contain discrete variables.
+    source: Hand-checked benchmark definition.
+    expected_text: MILP
+  - id: objective_is_ten
+    type: objective_interval
+    description: The expected optimal objective is ten.
+    source: Complete enumeration of the small integer domain.
+    minimum: 10
+    maximum: 10
+    tolerance: 1.0e-7
+  - id: x_is_two
+    type: variable_interval
+    description: The expected optimal number of batches is two.
+    source: Complete enumeration of the small integer domain.
+    entity: x
+    minimum: 2
+    maximum: 2
+    tolerance: 1.0e-7

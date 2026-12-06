@@ -1,0 +1,29 @@
+schema_version: 1
+model:
+  title: Production planning demonstration
+  description: A small continuous LP used to demonstrate evidence-grounded explanation.
+  objective_unit: EUR/week
+  assumptions:
+    - Demand and capacities are fixed for this recorded run.
+variables:
+  production_a:
+    label: Production at Plant A
+    description: Weekly production assigned to Plant A.
+    unit: units/week
+  production_b:
+    label: Production at Plant B
+    description: Weekly production assigned to Plant B.
+    unit: units/week
+constraints:
+  demand:
+    label: Demand requirement
+    description: Required weighted weekly output.
+    activity_unit: units/week
+  capacity:
+    label: Shared capacity
+    description: Total weekly production capacity.
+    activity_unit: units/week
+  balance:
+    label: Plant balance
+    description: The two plants must produce equal quantities.
+    activity_unit: units/week

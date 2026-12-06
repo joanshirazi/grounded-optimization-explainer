@@ -1,0 +1,16 @@
+schema_version: 1
+questions:
+  - id: q_objective
+    type: objective
+    text: What objective value was obtained?
+  - id: q_plant_a
+    type: variable_value
+    entity: production_a
+    text: How much does Plant A produce?
+  - id: q_capacity
+    type: constraint_status
+    entity: capacity
+    text: Is the shared capacity binding?
+  - id: q_conflict
+    type: infeasibility
+    text: Which requirements conflict?

@@ -1,0 +1,13 @@
+instances:
+  - id: Production planning LP
+    demo: true
+    model: production_feasible.lp
+    metadata: production_metadata.yaml
+    external_results: production_external_results.json
+    questions: production_questions.yaml
+  - id: Batch production MILP
+    demo: true
+    model: production_milp.lp
+    metadata: production_milp_metadata.yaml
+    validation: production_milp_validation.yaml
+    questions: production_milp_questions.yaml

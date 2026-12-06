@@ -1,0 +1,17 @@
+.env
+.env.*
+.venv/
+.secrets/
+.state/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+runs/
+inputs/
+tmp/
+*.sqlite
+*.sqlite-*
+*.dpapi
+*.pem
+*.key
+**/.streamlit/secrets.toml

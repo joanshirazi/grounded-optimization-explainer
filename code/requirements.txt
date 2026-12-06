@@ -1,0 +1,7 @@
+highspy==1.15.1
+numpy==2.5.3
+openai==3.29.0
+pydantic==2.14.1
+PyYAML==6.0.3
+scipy==1.18.0
+streamlit==1.65.0

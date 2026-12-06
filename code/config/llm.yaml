@@ -1,0 +1,12 @@
+schema_version: 1
+generation_model: gpt-6.1-sol
+chat_model: gpt-6-luna
+generation_reasoning: low
+chat_reasoning: none
+generation_max_output_tokens: 8192
+chat_max_output_tokens: 2048
+route_max_output_tokens: 512
+request_timeout_seconds: 120
+budget_id: thesis_completion_20261014
+budget_usd: 5.0
+project_budget_usd: 5.0
