@@ -75,10 +75,11 @@ If you need a solution record for a model, capture one with HiGHS:
 python -m grounded_explainer capture-solution --model my_model.mps --output my_result.json
 python -m grounded_explainer run --model my_model.mps --external-results my_result.json --validation checks.yaml --mode deterministic
 python -m grounded_explainer ask <run-id> --question "Explain the constraints" --mode deterministic
+python -m grounded_explainer ask <run-id> --question "What if we set x to 1?" --mode deterministic
 python -m grounded_explainer verify <run-id>
 ```
 
-Omit any optional argument whose file you do not have. Solver values must use original variable names or the normalized identifiers. The SHA-256 is over the exact model bytes. Regenerate the result record if the model changes.
+Omit any optional argument whose file you do not have. Replace `x` with a variable from your model. Solver values must use original variable names or the normalized identifiers. The SHA-256 is over the exact model bytes. Regenerate the result record if the model changes.
 
 ## Manual and AI-assisted modes
 

@@ -28,7 +28,7 @@ from .model_io import (
 )
 from .planning import GLOSSARY, deterministic_plan, validate_plan
 from .reporting import render_released_explanations, render_report, render_report_legacy
-from .retrieval import EMBEDDING_MODEL, EMBEDDING_REVISION, Embedder, build_index, records_from_bundle
+from .retrieval import Embedder, build_index, records_from_bundle
 from .schemas import (
     ArtifactRecord,
     AtomicExplanationDocument,

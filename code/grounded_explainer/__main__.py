@@ -82,6 +82,8 @@ def _print_answer(run_dir: Path) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     args = _parser().parse_args(argv)
+    if args.command in {"run", "ask", "chat", "ui", "prepare"}:
+        os.environ.setdefault("GROUNDED_EXPLAINER_RETRIEVAL", "tokens")
     try:
         if args.command == "capture-solution":
             from .model_io import load_model
@@ -110,7 +112,6 @@ def main(argv: list[str] | None = None) -> int:
         if args.command == "ui":
             import subprocess
             app = Path(__file__).with_name("ui_app.py")
-            os.environ.setdefault("GROUNDED_EXPLAINER_RETRIEVAL", "tokens")
             return subprocess.call([sys.executable, "-m", "streamlit", "run", str(app),
                                     "--server.address=127.0.0.1", "--server.port=8501", "--server.headless=true",
                                     "--browser.gatherUsageStats=false"])
@@ -135,7 +136,6 @@ def main(argv: list[str] | None = None) -> int:
             print(f"Frozen-response reassessment: {result / 'results.md'}")
             return 0
         if args.command == "run":
-            os.environ.setdefault("GROUNDED_EXPLAINER_RETRIEVAL", "tokens")
             config = load_config(args.llm_config)
             if args.generation_model:
                 config = config.model_copy(update={"generation_model": args.generation_model})
